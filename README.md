@@ -1,6 +1,6 @@
 # Student Records Manager
 
-Team motto: Test twice, merge once. 
+Team motto: Code together, ship together. 
 
 AppDev Prelim Laboratory Activity 2 - Group 2
 
