@@ -1,5 +1,6 @@
 # Student Records Manager
 
+Team motto: Code together, ship together. 
 Team motto: Confirm first, delete later 
 Team motto: Test twice, merge once. 
 
