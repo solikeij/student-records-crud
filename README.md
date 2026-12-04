@@ -1,6 +1,6 @@
 # Student Records Manager
 
-Team motto: TBD 
+Team motto: Test twice, merge once. 
 
 AppDev Prelim Laboratory Activity 2 - Group 2
 
