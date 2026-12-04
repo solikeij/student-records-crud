@@ -1,5 +1,6 @@
 # Student Records Manager
 
+Team motto: Confirm first, delete later 
 Team motto: Test twice, merge once. 
 
 AppDev Prelim Laboratory Activity 2 - Group 2
