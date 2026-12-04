@@ -1,31 +1,37 @@
-<?php 
-// Shared database connection. 
-$host = 'db'; // MySQL service name from docker-compose.yml
-$dbname = 'student_records'; 
-$user = 'root'; 
-$pass = 'rootpassword';
+<?php
 
-header('Content-Type: application/json'); 
+$host = 'db';
+$dbname = 'testdb';
+$username = 'user';
+$password = 'pass';
+$port = '3306';
 
-try { 
- $pdo = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8mb4", $user, $pass, [  
-    PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, 
-    PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC, 
-    ]); 
-} catch (PDOException $e) { 
- http_response_code(500); 
- echo json_encode(['success' => false, 'message' => 'Database connection  failed']); 
- exit; 
-} 
+try {
 
-// Send a JSON response and stop. 
-function respond($data, $status = 200) { 
- http_response_code($status); 
- echo json_encode($data);
- exit; 
-} 
+    $pdo = new PDO(
+        "mysql:host=$host;port=$port;dbname=$dbname;charset=utf8mb4",
+        $username,
+        $password
+    );
 
-// Read the JSON body sent by fetch(). 
-function getJsonInput() { 
- return json_decode(file_get_contents('php://input'), true) ?? []; 
-} 
+    $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+    $pdo->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE, PDO::FETCH_ASSOC);
+
+} catch (PDOException $e) {
+
+    error_log($e->getMessage());
+
+    respond([
+        'success' => false,
+        'message' => 'Database connection failed'
+    ], 500);
+}
+
+function respond($data, $statusCode = 200) {
+
+    http_response_code($statusCode);
+    header('Content-Type: application/json');
+
+    echo json_encode($data);
+    exit;
+}
