@@ -13,7 +13,9 @@ if ($_SERVER['REQUEST_METHOD'] !== 'GET') {
 
 try {
     // Get search keyword
-    $search = trim($_GET['search'] ?? '');
+    $search = isset($_GET['search'])
+    ? trim($_GET['search'])
+    : '';
 
     if ($search !== '') {
 
