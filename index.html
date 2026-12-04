@@ -1,0 +1,43 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+ <meta charset="UTF-8"> 
+ <title>Student Records Manager</title> 
+ <link rel="stylesheet" href="css/style.css"> 
+</head> 
+<body> 
+
+ <h1>Student Records Manager</h1> 
+
+ <!-- CREATE / UPDATE form: Members 2 and 4 --> 
+<form id="student-form"> 
+    <input type="hidden" id="student-id"> 
+    <input type="text" id="name" placeholder="Full name" required>  
+    <input type="text" id="course" placeholder="Course (e.g. BSIT)" required>  
+    <input type="number" id="year" placeholder="Year level" min="1" max="5" required>  
+    <button type="submit" id="save-btn">Add Student</button> 
+    <button type="button" id="cancel-btn" hidden>Cancel</button>  
+</form> 
+
+ <!-- READ: Member 3 --> 
+ <input type="search" id="search" placeholder="Search by name or course">  <table id="student-table"> 
+ <thead> 
+    <tr>
+        <th>Name</th>
+        <th>Course</th>
+        <th>Year</th>
+        <th>Actions</th>
+    </tr>  
+  </thead> 
+ <tbody></tbody> 
+ </table> 
+
+ <script src="js/api.js"></script> 
+ <script src="js/create.js"></script> 
+ <script src="js/update.js"></script> 
+ <script src="js/delete.js"></script> 
+ <script src="js/read.js"></script>
+</body> 
+</html> 
+
+
