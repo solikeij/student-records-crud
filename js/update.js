@@ -1,5 +1,5 @@
 // Member 4 - Update feature
-
+// The js of the update feature
 function enterEditMode() {
   document.getElementById("save-btn").textContent = "Update Student";
   document.getElementById("cancel-btn").hidden = false;
