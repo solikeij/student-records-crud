@@ -1,0 +1,111 @@
+/* Member 5 - Styling */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+/* Form */
+#student-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+#student-form input {
+  flex: 1 1 180px;
+  padding: 10px;
+  border: 1px solid #c5ccd3;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+#student-form input:focus,
+#search:focus {
+  outline: 2px solid #2f6fed;
+  border-color: #2f6fed;
+}
+
+/* Buttons */
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  background: #2f6fed;
+  color: #fff;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+#cancel-btn {
+  background: #6b7580;
+}
+
+/* Delete button (red) */
+.delete-btn,
+#student-table td button:last-child {
+  background: #d93025;
+}
+
+/* Search */
+#search {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border: 1px solid #c5ccd3;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Table */
+#student-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+#student-table th,
+#student-table td {
+  padding: 12px;
+  text-align: left;
+}
+
+#student-table th {
+  background: #2f6fed;
+  color: #fff;
+}
+
+/* Striped rows */
+#student-table tbody tr:nth-child(even) {
+  background: #f0f3f7;
+}
+
+#student-table td button {
+  margin-right: 6px;
+  padding: 6px 12px;
+}
