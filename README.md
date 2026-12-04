@@ -1,6 +1,6 @@
 # Student Records Manager
 
-Team motto: TBD 
+Team motto: Grass is green 
 
 AppDev Prelim Laboratory Activity 2 - Group 2
 
