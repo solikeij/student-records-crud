@@ -1,5 +1,7 @@
 # Student Records Manager
 
+Team motto: TBD 
+
 AppDev Prelim Laboratory Activity 2 - Group 2
 
 A PHP and MySQL CRUD application for managing student records. It uses PHP 8.3 and Apache for the app, MySQL 8 for storage, and phpMyAdmin for database administration.
