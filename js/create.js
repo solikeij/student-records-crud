@@ -1,5 +1,4 @@
 // Member 2: Create feature
-
 // Send a POST request to create.php and refresh the table
 async function addStudent(student) {
     const result = await apiRequest("create.php", "POST", student);
@@ -14,7 +13,6 @@ async function addStudent(student) {
         renderTable();
     }
 }
-
 // Clear all form fields and reset the buttons back to Add mode
 function resetForm() {
     document.getElementById("student-form").reset();
@@ -22,7 +20,6 @@ function resetForm() {
     document.getElementById("save-btn").textContent = "Add Student";
     document.getElementById("cancel-btn").hidden = true;
 }
-
 // Listen for form submission (handles both Add and Update modes)
 document.getElementById("student-form").addEventListener("submit", async (e) => {
     e.preventDefault();
@@ -31,7 +28,6 @@ document.getElementById("student-form").addEventListener("submit", async (e) => 
     const name = document.getElementById("name").value.trim();
     const course = document.getElementById("course").value.trim();
     const year_level = parseInt(document.getElementById("year").value, 10);
-
     // Client-side validation
     if (!name || !course) {
         alert("Name and course are required.");
