@@ -1,6 +1,6 @@
 # Student Records Manager
 
-Team motto: TBD 
+Team motto: Confirm first, delete later 
 
 AppDev Prelim Laboratory Activity 2 - Group 2
 
