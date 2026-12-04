@@ -23,7 +23,8 @@ async function renderTable(search = "") {
         }
 
         // Store retrieved student records
-        students = result.data;
+        students = Array.isArray(result.data) ? result.data : [];
+
 
         // Clear existing table rows
         tbody.replaceChildren();
