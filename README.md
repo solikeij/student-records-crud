@@ -98,3 +98,5 @@ docker compose down
 ```
 
 The MySQL data is stored in the `db_data` Docker volume and remains when the containers are stopped. Removing that volume deletes the stored database data.
+
+Team motto: Code together, ship together.
