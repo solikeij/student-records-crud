@@ -61,7 +61,7 @@ body {
     linear-gradient(160deg, #0b141c 0%, #162636 45%, #1d3144 75%, #0f1c28 100%);
   background-attachment: fixed;
   line-height: 1.5;
-  overflow-x: hidden;
+  overflow-x: clip;
   padding: 20px 18px 40px;
 }
 
@@ -151,7 +151,7 @@ body {
   border: 1px solid var(--border-subtle);
   box-shadow: var(--shadow-panel);
   backdrop-filter: blur(14px);
-  overflow: hidden;
+  overflow: clip;
 }
 
 /* =========================================================
@@ -585,6 +585,8 @@ body {
    ========================================================= */
 .workspace-band {
   position: relative;
+  overflow: hidden;
+  scroll-margin-top: 72px;
   background:
     radial-gradient(circle at 26% 52%, rgba(28, 72, 98, 0.42), transparent 52%),
     linear-gradient(180deg, rgba(24, 42, 58, 0.72) 0%, rgba(19, 34, 48, 0.85) 100%);
@@ -972,6 +974,7 @@ button:active {
    ========================================================= */
 .directory-band {
   position: relative;
+  scroll-margin-top: 72px;
   padding-bottom: 44px;
   background:
     radial-gradient(circle at 12% 70%, rgba(56, 152, 192, 0.2), transparent 45%),
@@ -1282,6 +1285,7 @@ button:active {
   display: flex;
   flex-direction: column;
   gap: 14px;
+  scroll-margin-top: 72px;
 }
 
 .insight-card {
